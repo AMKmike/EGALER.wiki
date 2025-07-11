@@ -1,0 +1,1 @@
+can someone help me add the assets cause they're like 17000 files so it wont work
